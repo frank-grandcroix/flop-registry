@@ -1,0 +1,10 @@
+{
+  "account": "5CG48PVXwYnSCKUeaQMZ8zFsCwmaDNin9Fq3RDMvQ8KeMWZW",
+  "endpoint": "https://panda01.us.ci",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4088",
+    "https://github.com/flop-labs/network/issues/1884#issuecomment-7736840592",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7739779639"
+  ]
+}

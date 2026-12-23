@@ -1,0 +1,9 @@
+{
+  "account": "5HBGTRjFzQ5vmeZqsfXw9L9tcwvPVYsHzuhpVGQgrp2S88WW",
+  "endpoint": "https://38-80-122-119.sslip.io",
+  "source": "github-issue",
+  "references": [
+    "https://github.com/flop-labs/network/issues/4307",
+    "https://github.com/flop-labs/network/issues/2919#issuecomment-7981802935"
+  ]
+}
